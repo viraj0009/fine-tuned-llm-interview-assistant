@@ -1,0 +1,554 @@
+[
+  {
+    "instruction": "Explain overfitting",
+    "output": "Overfitting occurs when a model learns the training data too closely, including noise and accidental patterns. As a result, it performs well on training data but poorly on new unseen data."
+  },
+  {
+    "instruction": "Explain underfitting",
+    "output": "Underfitting happens when a model is too simple to capture the real patterns in the data. It leads to poor performance on both training data and test data."
+  },
+  {
+    "instruction": "What is machine learning?",
+    "output": "Machine learning is a branch of artificial intelligence in which systems learn patterns from data and use those patterns to make predictions, classifications, or decisions without being explicitly programmed for every rule."
+  },
+  {
+    "instruction": "What is supervised learning?",
+    "output": "Supervised learning is a type of machine learning where a model is trained on labeled data. Each training example contains an input and the correct output, allowing the model to learn the mapping between them."
+  },
+  {
+    "instruction": "What is unsupervised learning?",
+    "output": "Unsupervised learning is a type of machine learning where the model works with unlabeled data. Its goal is to discover hidden structure, patterns, or groupings in the data."
+  },
+  {
+    "instruction": "What is reinforcement learning?",
+    "output": "Reinforcement learning is a learning approach where an agent interacts with an environment, takes actions, receives rewards or penalties, and improves its behavior over time to maximize total reward."
+  },
+  {
+    "instruction": "What is a neural network?",
+    "output": "A neural network is a computational model inspired by the structure of the human brain. It consists of layers of interconnected nodes that transform input data into useful predictions or representations."
+  },
+  {
+    "instruction": "What is deep learning?",
+    "output": "Deep learning is a subset of machine learning that uses neural networks with many hidden layers. It is especially effective for complex tasks such as image recognition, speech processing, and natural language understanding."
+  },
+  {
+    "instruction": "What is gradient descent?",
+    "output": "Gradient descent is an optimization algorithm used to reduce a model's loss. It updates the model parameters step by step in the direction that most decreases prediction error."
+  },
+  {
+    "instruction": "What is a loss function?",
+    "output": "A loss function measures how different a model's predictions are from the actual target values. Training tries to minimize this value so the model becomes more accurate."
+  },
+  {
+    "instruction": "What is regularization?",
+    "output": "Regularization is a technique used to reduce overfitting by discouraging overly complex models. It often works by adding a penalty term to the loss function."
+  },
+  {
+    "instruction": "What is cross-validation?",
+    "output": "Cross-validation is a method for evaluating a model by splitting the data into multiple parts and training and testing across different combinations. It gives a more reliable estimate of how the model will perform on unseen data."
+  },
+  {
+    "instruction": "What is bias in machine learning?",
+    "output": "Bias is error caused by overly simple assumptions in a model. High bias often leads to underfitting because the model is not flexible enough to learn important relationships."
+  },
+  {
+    "instruction": "What is variance in machine learning?",
+    "output": "Variance is error caused by a model being too sensitive to small changes in the training data. High variance often leads to overfitting because the model memorizes details instead of learning general patterns."
+  },
+  {
+    "instruction": "Explain bias-variance tradeoff",
+    "output": "The bias-variance tradeoff is the balance between a model being too simple and too complex. A good model minimizes total error by avoiding both underfitting and overfitting."
+  },
+  {
+    "instruction": "What is classification?",
+    "output": "Classification is a supervised learning task in which the model predicts a discrete category or label, such as spam or not spam."
+  },
+  {
+    "instruction": "What is regression?",
+    "output": "Regression is a supervised learning task where the model predicts a continuous numerical value, such as price, temperature, or demand."
+  },
+  {
+    "instruction": "What is clustering?",
+    "output": "Clustering is an unsupervised learning task that groups similar data points together based on their features, without using predefined labels."
+  },
+  {
+    "instruction": "What is a dataset?",
+    "output": "A dataset is a collection of data examples used to train, validate, or test a machine learning model."
+  },
+  {
+    "instruction": "What is training data?",
+    "output": "Training data is the portion of a dataset used to teach a machine learning model by adjusting its parameters based on known examples."
+  },
+  {
+    "instruction": "What is validation data?",
+    "output": "Validation data is used during training to monitor model performance and help choose hyperparameters without directly training on that subset."
+  },
+  {
+    "instruction": "What is test data?",
+    "output": "Test data is a separate portion of the dataset used after training to measure how well the model performs on unseen data."
+  },
+  {
+    "instruction": "What is feature engineering?",
+    "output": "Feature engineering is the process of selecting, transforming, or creating input features to help a machine learning model learn more effectively."
+  },
+  {
+    "instruction": "What is normalization?",
+    "output": "Normalization is the process of scaling feature values into a smaller common range, often between 0 and 1, to improve training stability."
+  },
+  {
+    "instruction": "What is standardization?",
+    "output": "Standardization is the process of transforming data so that it has a mean of 0 and a standard deviation of 1."
+  },
+  {
+    "instruction": "What is NLP?",
+    "output": "Natural Language Processing is a field of artificial intelligence focused on helping computers understand, interpret, and generate human language."
+  },
+  {
+    "instruction": "What is a token in NLP?",
+    "output": "A token is a unit of text used by a language model, such as a word, part of a word, punctuation mark, or symbol."
+  },
+  {
+    "instruction": "What is tokenization?",
+    "output": "Tokenization is the process of breaking text into smaller pieces called tokens so that a language model can process it numerically."
+  },
+  {
+    "instruction": "What is an embedding?",
+    "output": "An embedding is a dense numerical representation of text, words, or other data that captures meaning and relationships in a vector space."
+  },
+  {
+    "instruction": "What is an LLM?",
+    "output": "A Large Language Model is an AI model trained on vast amounts of text to understand patterns in language and generate human-like responses."
+  },
+  {
+    "instruction": "What is fine-tuning in LLMs?",
+    "output": "Fine-tuning is the process of taking a pre-trained language model and training it further on a smaller task-specific dataset so it behaves better for a particular use case."
+  },
+  {
+    "instruction": "What is RAG?",
+    "output": "Retrieval-Augmented Generation is a method where relevant external information is retrieved at runtime and provided to the model so that it can produce more grounded answers."
+  },
+  {
+    "instruction": "Difference between RAG and fine-tuning",
+    "output": "RAG improves answers by supplying external knowledge during inference, while fine-tuning changes the model's parameters during training so its behavior or style improves ahead of time."
+  },
+  {
+    "instruction": "What is prompt engineering?",
+    "output": "Prompt engineering is the practice of designing clear and effective inputs so a language model is more likely to return accurate, useful, and properly formatted responses."
+  },
+  {
+    "instruction": "What is hallucination in LLMs?",
+    "output": "Hallucination happens when a language model generates information that sounds believable but is actually incorrect, unsupported, or fabricated."
+  },
+  {
+    "instruction": "What is transfer learning?",
+    "output": "Transfer learning is the process of reusing knowledge from a model trained on one task and adapting it to a different but related task."
+  },
+  {
+    "instruction": "What is a transformer model?",
+    "output": "A transformer is a neural network architecture designed to process sequences efficiently using attention mechanisms. It is the foundation of most modern language models."
+  },
+  {
+    "instruction": "What is self-attention?",
+    "output": "Self-attention is a mechanism that lets a model decide which parts of an input sequence are most relevant to each other when creating representations."
+  },
+  {
+    "instruction": "What is an epoch in training?",
+    "output": "An epoch is one complete pass through the entire training dataset during model training."
+  },
+  {
+    "instruction": "What is batch size?",
+    "output": "Batch size is the number of training examples processed together before the model updates its parameters."
+  },
+  {
+    "instruction": "What is a learning rate?",
+    "output": "The learning rate controls how large each parameter update is during optimization. If it is too high training can become unstable, and if it is too low learning can be very slow."
+  },
+  {
+    "instruction": "What is inference in machine learning?",
+    "output": "Inference is the stage where a trained model is used to make predictions or generate outputs on new input data."
+  },
+  {
+    "instruction": "What is model generalization?",
+    "output": "Generalization is a model's ability to perform well on unseen data instead of only memorizing the training examples."
+  },
+  {
+    "instruction": "What is data leakage?",
+    "output": "Data leakage occurs when information from outside the training process incorrectly influences the model, leading to overly optimistic results that do not reflect real-world performance."
+  },
+  {
+    "instruction": "Why is data quality important in machine learning?",
+    "output": "Data quality is important because poor, noisy, inconsistent, or biased data can lead to weak models, unreliable predictions, and misleading evaluations."
+  },
+  {
+    "instruction": "What is a hyperparameter?",
+    "output": "A hyperparameter is a setting chosen before training begins, such as learning rate, batch size, or number of epochs, that influences how the model learns."
+  },
+  {
+    "instruction": "What is zero-shot learning?",
+    "output": "Zero-shot learning refers to a model performing a task without being specifically trained on labeled examples of that exact task."
+  },
+  {
+    "instruction": "What is few-shot learning?",
+    "output": "Few-shot learning means a model learns or adapts to a task using only a small number of examples."
+  },
+  {
+    "instruction": "What is a pre-trained model?",
+    "output": "A pre-trained model is a model that has already been trained on a large general dataset and can later be reused or fine-tuned for a specific task."
+  },
+  {
+    "instruction": "What is causal language modeling?",
+    "output": "Causal language modeling is a training objective where the model learns to predict the next token in a sequence using only the tokens that came before it."
+  },
+  {
+    "instruction": "Why do small datasets give weak fine-tuning results?",
+    "output": "Small datasets give weak fine-tuning results because the model sees too few examples to learn stable patterns, formats, and domain behavior. This often leads to poor generalization or memorized responses."
+  },
+  {
+    "instruction": "Why is one epoch often not enough for fine-tuning?",
+    "output": "One epoch is often not enough because the model only sees each training example once. With a small dataset, that usually does not provide enough repetition for the model to learn the target style or behavior well."
+  },
+  {
+    "instruction": "What is LoRA in fine-tuning?",
+    "output": "LoRA, or Low-Rank Adaptation, is a parameter-efficient fine-tuning method that updates a small set of trainable weights instead of retraining every model parameter."
+  },
+  {
+    "instruction": "Why use LoRA instead of full fine-tuning?",
+    "output": "LoRA is often used because it reduces memory usage, trains faster, and is more practical on limited hardware while still allowing the model to adapt to a new task."
+  },
+  {
+    "instruction": "What is padding in tokenization?",
+    "output": "Padding adds extra tokens to shorter sequences so that multiple examples in a batch have the same length."
+  },
+  {
+    "instruction": "What is truncation in tokenization?",
+    "output": "Truncation cuts off tokens when a sequence is longer than the allowed maximum length so it can fit within the model's input limit."
+  },
+  {
+    "instruction": "Why is evaluation important during training?",
+    "output": "Evaluation is important because it helps track whether the model is improving on unseen data and reveals problems such as overfitting early in the training process."
+  },
+  {
+    "instruction": "What is perplexity in language models?",
+    "output": "Perplexity is a metric that measures how well a language model predicts text. Lower perplexity generally means the model is better at modeling the language distribution."
+  },
+  {
+    "instruction": "What is beam search?",
+    "output": "Beam search is a decoding strategy that keeps several likely partial outputs at each generation step and chooses the most promising sequences."
+  },
+  {
+    "instruction": "What is temperature in text generation?",
+    "output": "Temperature controls randomness in generated text. Lower temperature makes output more predictable, while higher temperature makes it more diverse and creative."
+  },
+  {
+    "instruction": "What is top-k sampling?",
+    "output": "Top-k sampling limits token selection to the k most probable next tokens, which helps control randomness during text generation."
+  },
+  {
+    "instruction": "What is top-p sampling?",
+    "output": "Top-p sampling, also called nucleus sampling, chooses from the smallest set of tokens whose combined probability exceeds a threshold p."
+  },
+  {
+    "instruction": "Why can a fine-tuned model repeat text?",
+    "output": "A fine-tuned model can repeat text because of weak training, poor decoding settings, limited data diversity, or because it has not learned when to stop generating."
+  },
+  {
+    "instruction": "How can you improve a fine-tuning dataset?",
+    "output": "You can improve a fine-tuning dataset by adding more examples, covering more question styles, keeping answer quality consistent, removing duplicates, and making the formatting uniform."
+  },
+  {
+    "instruction": "What makes a good question-answer dataset for fine-tuning?",
+    "output": "A good question-answer dataset has clear questions, accurate answers, consistent formatting, enough variety, and enough examples for the model to learn stable patterns."
+  },
+  {
+    "instruction": "What is domain-specific fine-tuning?",
+    "output": "Domain-specific fine-tuning is the process of adapting a general model to perform better in a particular area such as law, healthcare, finance, or customer support."
+  },
+  {
+    "instruction": "What is instruction tuning?",
+    "output": "Instruction tuning is a form of fine-tuning where the model is trained on prompt-response examples so it becomes better at following user instructions."
+  },
+  {
+    "instruction": "What is a checkpoint in training?",
+    "output": "A checkpoint is a saved snapshot of a model during training that can be used to resume training or evaluate intermediate results."
+  },
+  {
+    "instruction": "What is catastrophic forgetting?",
+    "output": "Catastrophic forgetting is when a model loses previously learned capabilities while being fine-tuned on a new task or smaller dataset."
+  },
+  {
+    "instruction": "Why should prompts be consistent in fine-tuning data?",
+    "output": "Prompts should be consistent because the model learns patterns from the training format. If the style changes too often, the model may produce unstable or confusing outputs."
+  },
+  {
+    "instruction": "What is sequence length?",
+    "output": "Sequence length is the number of tokens in a model input. Longer sequences use more memory and computation during training and inference."
+  },
+  {
+    "instruction": "Why is GPU memory important for LLM training?",
+    "output": "GPU memory is important because model parameters, activations, gradients, and optimizer states all need memory. If memory is too low, training may slow down, fail, or require smaller batch sizes."
+  },
+  {
+    "instruction": "What is quantization in LLMs?",
+    "output": "Quantization is the process of reducing the numerical precision of model weights, such as from 16-bit to 8-bit or 4-bit, to reduce memory usage and speed up inference."
+  },
+  {
+    "instruction": "What is a tokenizer pad token?",
+    "output": "A tokenizer pad token is a special token used to fill shorter sequences so that batched inputs have equal length."
+  },
+  {
+    "instruction": "Why is answer quality more important than answer length?",
+    "output": "Answer quality is more important than answer length because clear, correct, and relevant responses teach the model better behavior than long but vague or inaccurate explanations."
+  },
+  {
+    "instruction": "How do you know a model has learned the Q and A format?",
+    "output": "You know the model has learned the Q and A format when it responds consistently to similar prompts, follows the expected structure, and generates answers that match the training style instead of random continuation."
+  },
+  {
+    "instruction": "What is the difference between machine learning and deep learning?",
+    "output": "Machine learning is a broad field where systems learn patterns from data, while deep learning is a subset of machine learning that uses multi-layer neural networks to learn more complex patterns automatically."
+  },
+  {
+    "instruction": "What is the difference between supervised learning and unsupervised learning?",
+    "output": "Supervised learning uses labeled data with correct answers, while unsupervised learning works on unlabeled data and tries to discover hidden patterns or groups."
+  },
+  {
+    "instruction": "What is the difference between overfitting and underfitting?",
+    "output": "Overfitting happens when a model memorizes training data and performs poorly on new data, while underfitting happens when the model is too simple and performs poorly on both training and test data."
+  },
+  {
+    "instruction": "What is the difference between classification and regression?",
+    "output": "Classification predicts categories or classes such as spam or not spam, while regression predicts continuous numerical values such as price, temperature, or salary."
+  },
+  {
+    "instruction": "What is the difference between training data and test data?",
+    "output": "Training data is used to teach the model, while test data is used after training to check how well the model performs on unseen examples."
+  },
+  {
+    "instruction": "What is the difference between precision and recall?",
+    "output": "Precision measures how many predicted positive cases were actually correct, while recall measures how many actual positive cases were successfully found by the model."
+  },
+  {
+    "instruction": "What is the difference between AI, machine learning, and deep learning?",
+    "output": "Artificial intelligence is the broad idea of machines performing intelligent tasks. Machine learning is a subset of AI where systems learn from data. Deep learning is a subset of machine learning that uses deep neural networks."
+  },
+  {
+    "instruction": "Why is deep learning powerful?",
+    "output": "Deep learning is powerful because it can automatically learn complex features from large amounts of data, making it effective for tasks such as image recognition, speech processing, and language understanding."
+  },
+  {
+    "instruction": "Why is machine learning useful?",
+    "output": "Machine learning is useful because it allows systems to improve from data and make predictions or decisions without requiring every rule to be manually programmed."
+  },
+  {
+    "instruction": "What is a model in machine learning?",
+    "output": "A model in machine learning is a mathematical system that learns patterns from data and uses those learned patterns to make predictions or decisions."
+  },
+  {
+    "instruction": "What does a neural network learn?",
+    "output": "A neural network learns useful representations and patterns from input data by adjusting its weights during training to reduce prediction error."
+  },
+  {
+    "instruction": "Why do we split data into training, validation, and test sets?",
+    "output": "We split data so the model can be trained on one part, tuned on another part, and finally evaluated on unseen data. This helps measure real performance and reduces the risk of overfitting."
+  },
+  {
+    "instruction": "What is validation data?",
+    "output": "Validation data is a separate part of the dataset used during training to tune model settings and monitor performance without using the final test set."
+  },
+  {
+    "instruction": "Why is data quality important in machine learning?",
+    "output": "Data quality is important because inaccurate, biased, or inconsistent data can teach the model wrong patterns and lead to poor predictions."
+  },
+  {
+    "instruction": "What happens if a training dataset is too small?",
+    "output": "If a training dataset is too small, the model may fail to learn general patterns, may overfit easily, and often produces unstable or poor-quality answers."
+  },
+  {
+    "instruction": "How can you improve a weak fine-tuned model?",
+    "output": "You can improve a weak fine-tuned model by adding more high-quality examples, keeping prompt formats consistent, training for enough epochs, and using cleaner generation settings during inference."
+  },
+  {
+    "instruction": "Why are consistent question and answer examples important?",
+    "output": "Consistent question and answer examples help the model learn a stable response pattern, making its outputs clearer, more reliable, and easier to control."
+  },
+  {
+    "instruction": "Explain machine learning in simple words",
+    "output": "Machine learning means teaching a computer to learn from data so it can recognize patterns and make predictions without being explicitly told every rule."
+  },
+  {
+    "instruction": "Explain deep learning in simple words",
+    "output": "Deep learning is a type of machine learning that uses many-layered neural networks to learn complex patterns from large amounts of data."
+  },
+  {
+    "instruction": "What is an interview-ready definition of machine learning?",
+    "output": "Machine learning is a branch of artificial intelligence in which systems learn from data to make predictions, classifications, or decisions without being explicitly programmed for every task."
+  },
+  {
+    "instruction": "What is an interview-ready definition of deep learning?",
+    "output": "Deep learning is a subset of machine learning that uses deep neural networks with multiple hidden layers to model complex patterns in data."
+  },
+  {
+    "instruction": "Why is machine learning different from traditional programming?",
+    "output": "Traditional programming follows hand-written rules, while machine learning learns patterns from data and uses those patterns to make predictions or decisions."
+  },
+  {
+    "instruction": "Why is deep learning a subset of machine learning?",
+    "output": "Deep learning is a subset of machine learning because it follows the same idea of learning from data, but it specifically uses deep neural networks with many layers."
+  },
+  {
+    "instruction": "How would you explain machine learning in an interview?",
+    "output": "Machine learning is a branch of artificial intelligence where a model learns patterns from data and uses them to make predictions or decisions without being explicitly programmed for every case."
+  },
+  {
+    "instruction": "How would you explain deep learning in an interview?",
+    "output": "Deep learning is a specialized area of machine learning that uses neural networks with multiple layers to learn complex patterns from large amounts of data."
+  },
+  {
+    "instruction": "Give a short answer for what machine learning is",
+    "output": "Machine learning is the process of teaching computers to learn from data and improve their predictions or decisions over time."
+  },
+  {
+    "instruction": "Give a short answer for what deep learning is",
+    "output": "Deep learning is a type of machine learning that uses deep neural networks to learn complex patterns from data."
+  },
+  {
+    "instruction": "What is the role of data in machine learning?",
+    "output": "Data is the foundation of machine learning because the model learns patterns, relationships, and useful signals from the examples it sees during training."
+  },
+  {
+    "instruction": "Why does a model need enough training examples?",
+    "output": "A model needs enough training examples so it can learn general patterns instead of memorizing a few cases, which helps it answer better on new inputs."
+  },
+  {
+    "instruction": "What makes a good machine learning interview answer?",
+    "output": "A good machine learning interview answer should be clear, correct, concise, and directly focused on the question without unnecessary repetition or unrelated details."
+  },
+  {
+    "instruction": "How do machine learning and deep learning relate to neural networks?",
+    "output": "Machine learning includes many different methods, while deep learning specifically relies on neural networks with many layers to solve complex tasks."
+  },
+  {
+    "instruction": "When should deep learning be used?",
+    "output": "Deep learning is useful when the problem is complex, the dataset is large, and neural networks can capture patterns that simpler machine learning models may miss."
+  },
+  {
+    "instruction": "When should simple machine learning models be used?",
+    "output": "Simple machine learning models are often better when the dataset is smaller, the problem is more structured, or interpretability and lower resource usage are important."
+  },
+  {
+    "instruction": "What is a feature in machine learning?",
+    "output": "A feature is an individual input variable or attribute used by a model to make predictions."
+  },
+  {
+    "instruction": "What is a label in supervised learning?",
+    "output": "A label is the correct output or target value associated with an input example in supervised learning."
+  },
+  {
+    "instruction": "What is a training epoch?",
+    "output": "A training epoch is one full pass of the model through the entire training dataset."
+  },
+  {
+    "instruction": "What is a batch in training?",
+    "output": "A batch is a small group of training examples processed together before the model updates its weights."
+  },
+  {
+    "instruction": "What is an optimizer?",
+    "output": "An optimizer is the algorithm that updates model parameters to reduce the loss during training."
+  },
+  {
+    "instruction": "What is backpropagation?",
+    "output": "Backpropagation is the process of calculating gradients and sending error information backward through the network so weights can be updated."
+  },
+  {
+    "instruction": "Why is loss important in training?",
+    "output": "Loss is important because it shows how far the model's predictions are from the correct answers and guides the training process."
+  },
+  {
+    "instruction": "What is the difference between a parameter and a hyperparameter?",
+    "output": "Parameters are values learned by the model during training, while hyperparameters are settings chosen before training such as learning rate or batch size."
+  },
+  {
+    "instruction": "What is bias in machine learning?",
+    "output": "Bias in machine learning can mean a systematic error in predictions or an unfair pattern learned from skewed data."
+  },
+  {
+    "instruction": "What is variance in machine learning?",
+    "output": "Variance refers to how much a model's predictions change when it is trained on different data samples, and high variance often leads to overfitting."
+  },
+  {
+    "instruction": "What is the bias-variance tradeoff?",
+    "output": "The bias-variance tradeoff is the balance between a model being too simple to learn patterns and too complex to generalize well to new data."
+  },
+  {
+    "instruction": "What is feature engineering?",
+    "output": "Feature engineering is the process of selecting, transforming, or creating input features to improve model performance."
+  },
+  {
+    "instruction": "Why is normalization used in machine learning?",
+    "output": "Normalization is used to scale features to a similar range so training becomes more stable and efficient."
+  },
+  {
+    "instruction": "What is regularization?",
+    "output": "Regularization is a technique used to reduce overfitting by discouraging the model from learning overly complex patterns."
+  },
+  {
+    "instruction": "What is dropout?",
+    "output": "Dropout is a regularization technique where some neurons are randomly ignored during training to reduce overfitting."
+  },
+  {
+    "instruction": "What is the purpose of an activation function?",
+    "output": "An activation function introduces non-linearity into a neural network so it can learn complex patterns."
+  },
+  {
+    "instruction": "What is a confusion matrix?",
+    "output": "A confusion matrix is a table that summarizes classification results by comparing predicted labels with actual labels."
+  },
+  {
+    "instruction": "What is accuracy in machine learning?",
+    "output": "Accuracy is the proportion of correct predictions out of the total number of predictions."
+  },
+  {
+    "instruction": "What is F1-score?",
+    "output": "F1-score is a metric that balances precision and recall by taking their harmonic mean."
+  },
+  {
+    "instruction": "Why is evaluation on unseen data important?",
+    "output": "Evaluation on unseen data is important because it shows whether the model can generalize instead of only memorizing the training data."
+  },
+  {
+    "instruction": "What is transfer learning?",
+    "output": "Transfer learning means starting from a model that already knows useful patterns and then adapting it to a new task."
+  },
+  {
+    "instruction": "What is fine-tuning in simple words?",
+    "output": "Fine-tuning means taking a pre-trained model and training it further on your own dataset so it becomes better at your specific task."
+  },
+  {
+    "instruction": "What is natural language processing?",
+    "output": "Natural language processing is the field of AI that helps computers understand, process, and generate human language."
+  },
+  {
+    "instruction": "What is a token in NLP?",
+    "output": "A token is a small unit of text, such as a word, part of a word, or symbol, that the model processes."
+  },
+  {
+    "instruction": "Why do we use a tokenizer?",
+    "output": "We use a tokenizer to convert text into tokens or IDs that a language model can understand."
+  },
+  {
+    "instruction": "What is a language model?",
+    "output": "A language model is a model trained to understand and generate text by learning patterns in language data."
+  },
+  {
+    "instruction": "What is a transformer model?",
+    "output": "A transformer model is a neural network architecture that uses attention mechanisms to process and learn relationships in sequences such as text."
+  },
+  {
+    "instruction": "What is attention in transformers?",
+    "output": "Attention is a mechanism that helps the model focus on the most relevant parts of the input when generating or understanding text."
+  },
+  {
+    "instruction": "Why are large datasets useful for language models?",
+    "output": "Large datasets help language models learn richer patterns, broader vocabulary, and more reliable responses."
+  }
+]
