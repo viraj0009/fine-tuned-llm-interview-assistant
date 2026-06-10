@@ -1,93 +1,253 @@
-# 📄 Fine-Tuned LLM AI Interview Assistant
+# 🚀 AI Interview Assistant (Fine-Tuned LLM with LoRA)
 
-This project is a **fine-tuned language model system** that allows users to ask AI/ML-related interview questions and get answers using a custom-trained model.
+A Generative AI project that fine-tunes DistilGPT-2 using LoRA (Low-Rank Adaptation) to answer AI/ML interview questions.
 
-The system uses a pretrained model (**DistilGPT-2**) and fine-tunes it on a small dataset of question-answer pairs.
+The project demonstrates the complete LLM fine-tuning workflow including:
 
----
-
-## 🚀 What This Project Does
-
-* Takes an AI/ML-related question as input
-* Filters out irrelevant questions
-* Uses a fine-tuned LLM to generate answers
-* Displays responses through a simple UI (Streamlit)
-
----
-
-## 🛠 Tech Stack
-
-* Python
-* Hugging Face Transformers
-* Datasets
-* PyTorch
-* Streamlit
+- Dataset preparation
+- Tokenization
+- PEFT/LoRA fine-tuning
+- Model evaluation
+- Loss tracking & visualization
+- Hugging Face Hub integration
+- Interactive Gradio application
 
 ---
 
-## ▶️ How to Run
+# 📌 Project Overview
 
-**1. Activate environment**
+This system is designed to answer AI/ML interview questions using a fine-tuned language model.
 
+Instead of performing full model fine-tuning, the project uses Parameter-Efficient Fine-Tuning (PEFT) with LoRA adapters, reducing trainable parameters while maintaining performance.
+
+The trained adapter is pushed to Hugging Face Hub and loaded dynamically inside the application.
+
+---
+
+# 🏗️ System Architecture
+
+User Question
+        │
+        ▼
+ Gradio Interface
+        │
+        ▼
+ Question Validation
+        │
+        ▼
+ Fine-Tuned DistilGPT-2
+      (LoRA Adapter)
+        │
+        ▼
+ Generated Answer
+
+---
+
+# 🛠 Tech Stack
+
+### Generative AI & NLP
+
+- Hugging Face Transformers
+- PEFT (LoRA)
+- DistilGPT-2
+- Datasets
+
+### Deep Learning
+
+- PyTorch
+
+### Deployment & UI
+
+- Gradio
+- Hugging Face Hub
+
+### Data Processing
+
+- Python
+- JSON
+
+### Visualization
+
+- Matplotlib
+
+---
+
+# ✨ Features
+
+✅ LoRA-based Fine-Tuning
+
+✅ Hugging Face Hub Integration
+
+✅ Interactive Gradio UI
+
+✅ Training Loss Tracking
+
+✅ Training Metrics Export
+
+✅ Base Model vs Fine-Tuned Model Evaluation
+
+✅ AI/ML Question Filtering
+
+✅ Reproducible Training Pipeline
+
+---
+
+# 📂 Project Structure
+
+```text
+Fine-Tuned LLM Project/
+│
+├── dataset/
+│   └── fine_tuning_dataset.json
+│
+├── training/
+│   └── train.py
+│
+├── app.py
+├── evaluate.py
+├── plot_loss.py
+├── requirements.txt
+├── screenshot.png
+└── README.md
 ```
+
+---
+
+# ⚙️ Installation
+
+### Clone Repository
+
+```bash
+git clone <your-repository-link>
+cd <repository-name>
+```
+
+### Create Virtual Environment
+
+```bash
+python -m venv llm_env
+```
+
+### Activate Environment
+
+Windows:
+
+```bash
 .\llm_env\Scripts\Activate.ps1
 ```
 
-**2. Train the model**
+### Install Dependencies
 
+```bash
+pip install -r requirements.txt
 ```
+
+---
+
+# 🏋️ Fine-Tuning
+
+Run:
+
+```bash
 python training/train.py
 ```
 
-**3. Run Streamlit UI**
+This script:
 
+- Loads DistilGPT-2
+- Applies LoRA adapters
+- Fine-tunes on custom AI/ML dataset
+- Stores training metrics
+- Pushes adapters to Hugging Face Hub
+
+---
+
+# 📊 Training Loss Visualization
+
+Generate training loss graph:
+
+```bash
+python plot_loss.py
 ```
-streamlit run app.py
+
+This creates:
+
+```text
+loss_curve.png
 ```
 
+which helps monitor model learning behavior during training.
+
 ---
 
-## 📷 Demo
+# 🧪 Model Evaluation
 
+Run:
+
+```bash
+python evaluate.py
 ```
-![App Screenshot](screenshot.png)
+
+This compares:
+
+- Original DistilGPT-2
+- Fine-Tuned LoRA Model
+
+and displays generated answers for comparison.
+
+---
+
+# ▶️ Run Application
+
+```bash
+python app.py
 ```
 
----
-
-## ⚠️ Notes
-
-* The model used (**DistilGPT-2**) is very small, so responses may not be very accurate
-* The dataset is limited, which affects learning quality
-* The model is not instruction-tuned, so answers may not be clean or well-structured
-* This project focuses on understanding the fine-tuning pipeline rather than perfect output
-* The trained model is not included in this repository
-* Run training/train.py to generate the model locally
-* Model is saved to D:/model. Update MODEL_DIR path if needed
+The Gradio interface allows users to ask AI/ML interview questions and receive answers from the fine-tuned model.
 
 ---
 
-## 🎯 What I Learned
+# 📷 Demo
 
-* How LLM fine-tuning works end-to-end
-* How to prepare and format training datasets
-* Tokenization and label masking for training
-* Using Hugging Face Trainer API
-* Deploying models using Streamlit
-* Understanding limitations of small models
+![Application Screenshot](screenshot.png)
 
 ---
 
-## 📌 Future Improvements
+# 🎯 Learning Outcomes
 
-* Use larger models (GPT-2 Medium, LLaMA, etc.)
-* Increase dataset size and quality
-* Apply instruction tuning techniques
-* Use LoRA / PEFT for efficient fine-tuning
-* Improve response quality with better prompting
+Through this project I learned:
+
+- LLM fine-tuning workflow
+- PEFT / LoRA implementation
+- Tokenization strategies
+- Hugging Face Trainer API
+- Adapter-based model training
+- Model evaluation techniques
+- Training metric visualization
+- Hugging Face Hub deployment
+- Building AI applications with Gradio
 
 ---
 
-## 👨‍💻 About Me
+# 🚧 Future Improvements
 
-I am transitioning from a mechanical engineering background into AI/ML, focusing on Generative AI and building practical projects like this.
+- Larger instruction-tuned models
+- Better dataset quality
+- Automated evaluation metrics
+- RAG integration
+- Quantized deployment
+- Multi-turn conversation support
+- Cloud deployment on Hugging Face Spaces
+
+---
+
+# 👨‍💻 Author
+
+Mechanical Engineering graduate transitioning into AI/ML and Generative AI through project-based learning.
+
+Focused on:
+
+- Generative AI
+- LLM Applications
+- NLP
+- AI Engineering
