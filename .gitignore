@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 version.text
 temp_results/
+training.zip
